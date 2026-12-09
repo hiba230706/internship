@@ -1,0 +1,6 @@
+{
+  "name": "Customer Feedback Portal",
+  "description": "Unified customer feedback and review portal with separate customer and administrator portals, moderation workflows, rating analytics, and localStorage persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
